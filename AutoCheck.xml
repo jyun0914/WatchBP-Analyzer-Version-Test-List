@@ -1,8 +1,8 @@
 <item>
-<version>5.0.0.0</version>
+<version>9.8.0.0</version>
 <url>"https://www.microlife.com/support/software-professional-products"</url>
 <changelog></changelog>
 <mandatory>false</mandatory>
-<MoreChangelogRUL/>
+<MoreChangelogRUL>http://www.microlife.com/watchbpanalyzer-change-log</MoreChangelogRUL>
 <Toast/>
 </item>
